@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build-extension":"npm run build && copy src\\manifest.json dist\\",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "build-extension": "node init && npm run build && copy src\\manifest.json dist\\",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
   },
